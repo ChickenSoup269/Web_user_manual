@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Chủ - My Product</title>
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="https://github.com/ChickenSoup269/privacy_extension_bookmark_2.0/blob/main/icon.png?raw=true">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="nav-container">
+            <ul>
+                <li><a href="#" data-page="home" class="nav-link active" data-i18n="nav_home">Trang Chủ</a></li>
+                <li><a href="#" data-page="about" class="nav-link" data-i18n="nav_about">Giới Thiệu</a></li>
+                <li><a href="#" data-page="guide" class="nav-link" data-i18n="nav_guide">Hướng Dẫn</a></li>
+                <li><a href="#" data-page="privacy" class="nav-link" data-i18n="nav_privacy">Privacy Policy</a></li>
+            </ul>
+            <div class="language-selector">
+                <button class="language-btn" id="languageBtn">
+                    <span id="currentLang">🇻🇳 Tiếng Việt</span>
+                    <span>▼</span>
+                </button>
+                <div class="language-dropdown" id="languageDropdown">
+                    <div class="language-option active" data-lang="vi">
+                        🇻🇳 Tiếng Việt
+                    </div>
+                    <div class="language-option" data-lang="en">
+                        🇬🇧 English
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HOME PAGE -->
+    <div id="home" class="page active">
+        <section class="hero">
+            <h1 data-i18n="home_title">Chào Mừng Đến Với Sản Phẩm Của Chúng Tôi</h1>
+            <p data-i18n="home_subtitle">Giải pháp tốt nhất cho nhu cầu của bạn</p>
+            <a href="#" class="btn" data-page="guide" data-i18n="home_cta">Bắt Đầu Ngay</a>
+        </section>
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem; color: #333;" data-i18n="home_features_title">Tính Năng
+                Nổi Bật</h2>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-icon">🚀</div>
+                    <h3 data-i18n="home_feature1_title">Nhanh Chóng</h3>
+                    <p data-i18n="home_feature1_desc">Hiệu suất vượt trội, xử lý nhanh chóng mọi tác vụ của bạn với công
+                        nghệ tiên tiến nhất.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🔒</div>
+                    <h3 data-i18n="home_feature2_title">Bảo Mật</h3>
+                    <p data-i18n="home_feature2_desc">Dữ liệu của bạn được bảo vệ tuyệt đối với các tiêu chuẩn bảo mật
+                        cao nhất trong ngành.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">💡</div>
+                    <h3 data-i18n="home_feature3_title">Dễ Sử Dụng</h3>
+                    <p data-i18n="home_feature3_desc">Giao diện thân thiện, trực quan giúp bạn làm quen và sử dụng ngay
+                        lập tức.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT PAGE -->
+    <div id="about" class="page">
+        <div class="container">
+            <h1 style="text-align: center; font-size: 3rem; color: #333; margin-bottom: 2rem;" data-i18n="about_title">
+                Giới Thiệu</h1>
+            <div class="about-content">
+                <div>
+                    <h2 style="color: #333;" data-i18n="about_us_title">Về Chúng Tôi</h2>
+                    <p style="margin: 1rem 0; font-size: 1.1rem;" data-i18n="about_desc1">
+                        Chúng tôi là đội ngũ chuyên gia giàu kinh nghiệm, tận tâm phát triển các giải pháp công nghệ
+                        hiện đại nhất cho khách hàng.
+                    </p>
+                    <p style="margin: 1rem 0; font-size: 1.1rem;" data-i18n="about_desc2">
+                        Với hơn 10 năm hoạt động trong ngành, chúng tôi đã phục vụ hàng nghìn khách hàng trên toàn thế
+                        giới và luôn cam kết mang đến chất lượng tốt nhất.
+                    </p>
+                    <ul style="margin: 1rem 0; padding-left: 2rem;">
+                        <li style="margin: 0.5rem 0;" data-i18n="about_list1">✓ Đội ngũ chuyên nghiệp</li>
+                        <li style="margin: 0.5rem 0;" data-i18n="about_list2">✓ Hỗ trợ 24/7</li>
+                        <li style="margin: 0.5rem 0;" data-i18n="about_list3">✓ Công nghệ tiên tiến</li>
+                        <li style="margin: 0.5rem 0;" data-i18n="about_list4">✓ Giá cả hợp lý</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <span data-i18n="about_image">Hình Ảnh Công Ty<br>📊</span>
+                </div>
+            </div>
+            <div style="margin-top: 4rem;">
+                <h2 style="color: #333; text-align: center; margin-bottom: 2rem;" data-i18n="about_achievements">Thành
+                    Tựu Của Chúng Tôi</h2>
+                <div class="cards">
+                    <div class="card" style="text-align: center;">
+                        <h3 style="font-size: 3rem; color: #333;">1000+</h3>
+                        <p data-i18n="about_stat1">Khách Hàng Hài Lòng</p>
+                    </div>
+                    <div class="card" style="text-align: center;">
+                        <h3 style="font-size: 3rem; color: #333;">50+</h3>
+                        <p data-i18n="about_stat2">Dự Án Hoàn Thành</p>
+                    </div>
+                    <div class="card" style="text-align: center;">
+                        <h3 style="font-size: 3rem; color: #333;">24/7</h3>
+                        <p data-i18n="about_stat3">Hỗ Trợ Khách Hàng</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- GUIDE PAGE -->
+    <div id="guide" class="page">
+        <div class="container">
+            <h1 style="text-align: center; font-size: 3rem; color: #333; margin-bottom: 2rem;" data-i18n="guide_title">
+                Hướng Dẫn Sử Dụng</h1>
+            <!-- Section 1 -->
+            <div class="guide-section">
+                <h2 data-i18n="guide_section1_title">1. Bắt Đầu - Hướng Dẫn Cài Đặt sử dụng</h2>
+                <div class="media-container">
+                    <div class="media-content" data-media-id="guide_video1">
+                        <span data-i18n="guide_video1">🎥 Video Hướng Dẫn Cài Đặt<br>(Thay bằng embed
+                            YouTube/Vimeo)</span>
+                    </div>
+                </div>
+                <div class="guide-content">
+                    <p style="margin: 1rem 0;" data-i18n="guide_section1_desc">Xem video hướng dẫn chi tiết về cách cài
+                        đặt và thiết lập ban đầu: </p>
+
+                    <ul class="step-list">
+                        <li><strong data-i18n="guide_title_version">Version tải</strong> <span
+                                data-i18n="guide_step4_desc"></span>
+                            <a href="https://github.com/ChickenSoup269/Extension_Bookmark-Manager/releases">All
+                                version
+                                releases</a></span>
+                        </li>
+                        <li><strong data-i18n="guide_step1_title">Tải xuống ứng dụng:</strong> <span
+                                data-i18n="guide_step1_desc">Truy cập trang web chính thức và tải xuống phiên bản phù
+                                hợp với hệ điều hành của bạn.</span></li>
+                        <li><strong data-i18n="guide_step2_title">Cài đặt:</strong> <span
+                                data-i18n="guide_step2_desc">Chạy file cài đặt và làm theo hướng dẫn trên màn
+                                hình.</span></li>
+                        <li><strong data-i18n="guide_step3_title">Đăng ký tài khoản:</strong> <span
+                                data-i18n="guide_step3_desc">Tạo tài khoản mới hoặc đăng nhập bằng tài khoản hiện
+                                có.</span></li>
+                        <li><strong data-i18n="guide_step4_title">Hoàn tất:</strong> <span
+                                data-i18n="guide_step4_desc">Bắt đầu sử dụng ngay sau khi hoàn thành các bước
+                                trên.</span></li>
+
+                    </ul>
+                    <div class="image-grid">
+                        <div class="image-item" data-media-id="guide_img1" data-i18n="guide_img1">Bước 1: Tải xuống
+                        </div>
+                        <div class="image-item" data-media-id="guide_img2" data-i18n="guide_img2">Bước 2: Cài đặt</div>
+                        <div class="image-item" data-media-id="guide_img3" data-i18n="guide_img3">Bước 3: Đăng ký</div>
+                    </div>
+                </div>
+            </div>
+            <!-- Section 2 -->
+            <div class="guide-section">
+                <h2 data-i18n="guide_section2_title">2. Giao Diện Người Dùng</h2>
+                <div class="media-container">
+                    <div class="media-content" data-media-id="guide_video2">
+                        <span data-i18n="guide_video2">🎥 Video Giới Thiệu Giao Diện<br>(Thay bằng embed
+                            YouTube/Vimeo)</span>
+                    </div>
+                </div>
+                <div class="guide-content">
+                    <p style="margin: 1rem 0;" data-i18n="guide_section2_desc">Tìm hiểu về các thành phần chính của giao
+                        diện:</p>
+                    <ul class="step-list">
+                        <li><strong data-i18n="guide_ui1_title">Thanh điều hướng:</strong> <span
+                                data-i18n="guide_ui1_desc">Nằm ở phía trên cùng, cho phép truy cập nhanh các tính năng
+                                chính.</span></li>
+                        <li><strong data-i18n="guide_ui2_title">Menu bên:</strong> <span data-i18n="guide_ui2_desc">Chứa
+                                các tùy chọn và cài đặt chi tiết.</span></li>
+                        <li><strong data-i18n="guide_ui3_title">Khu vực làm việc:</strong> <span
+                                data-i18n="guide_ui3_desc">Nơi bạn thực hiện các tác vụ chính.</span></li>
+                        <li><strong data-i18n="guide_ui4_title">Thanh trạng thái:</strong> <span
+                                data-i18n="guide_ui4_desc">Hiển thị thông tin và thông báo quan trọng.</span></li>
+                    </ul>
+                    <div class="image-grid">
+                        <div class="image-item" data-media-id="guide_img4" data-i18n="guide_img4">Thanh Điều Hướng</div>
+                        <div class="image-item" data-media-id="guide_img5" data-i18n="guide_img5">Menu Bên</div>
+                        <div class="image-item" data-media-id="guide_img6" data-i18n="guide_img6">Khu Vực Làm Việc</div>
+                        <div class="image-item" data-media-id="guide_img7" data-i18n="guide_img7">Thanh Trạng Thái</div>
+                    </div>
+                </div>
+            </div>
+            <!-- Section 3 -->
+            <div class="guide-section">
+                <h2 data-i18n="guide_section3_title">3. Tính Năng Nâng Cao</h2>
+                <div class="media-container">
+                    <div class="media-content" data-media-id="guide_video3">
+                        <span data-i18n="guide_video3">🎥 Video Tính Năng Nâng Cao<br>(Thay bằng embed
+                            YouTube/Vimeo)</span>
+                    </div>
+                </div>
+                <div class="guide-content">
+                    <p style="margin: 1rem 0;" data-i18n="guide_section3_desc">Khám phá các tính năng nâng cao để tối ưu
+                        hóa trải nghiệm:</p>
+                    <ul class="step-list">
+                        <li><strong data-i18n="guide_adv1_title">Tùy chỉnh giao diện:</strong> <span
+                                data-i18n="guide_adv1_desc">Thay đổi theme, màu sắc và bố cục theo sở thích.</span></li>
+                        <li><strong data-i18n="guide_adv2_title">Phím tắt:</strong> <span data-i18n="guide_adv2_desc">Sử
+                                dụng các tổ hợp phím để làm việc nhanh hơn.</span></li>
+                        <li><strong data-i18n="guide_adv3_title">Tích hợp:</strong> <span
+                                data-i18n="guide_adv3_desc">Kết nối với các ứng dụng và dịch vụ khác.</span></li>
+                        <li><strong data-i18n="guide_adv4_title">Backup & Restore:</strong> <span
+                                data-i18n="guide_adv4_desc">Sao lưu và khôi phục dữ liệu của bạn.</span></li>
+                    </ul>
+                    <div class="image-grid">
+                        <div class="image-item" data-media-id="guide_img8" data-i18n="guide_img8">Tùy Chỉnh Theme</div>
+                        <div class="image-item" data-media-id="guide_img9" data-i18n="guide_img9">Phím Tắt</div>
+                        <div class="image-item" data-media-id="guide_img10" data-i18n="guide_img10">Tích Hợp</div>
+                    </div>
+                </div>
+            </div>
+            <!-- Section 4 -->
+            <div class="guide-section">
+                <h2 data-i18n="guide_section4_title">4. Xử Lý Sự Cố Thường Gặp</h2>
+                <div class="media-container">
+                    <div class="media-content" data-media-id="guide_img11">
+                        <span data-i18n="guide_img11">Reset Mật Khẩu</span>
+                    </div>
+                </div>
+                <div class="guide-content">
+                    <p style="margin: 1rem 0;" data-i18n="guide_section4_desc">Giải đáp các vấn đề phổ biến:</p>
+                    <div style="background: #e0e0e0; padding: 1.5rem; border-radius: 10px; margin: 1rem 0;">
+                        <h3 style="color: #333; margin-bottom: 1rem;" data-i18n="guide_faq_title">❓ Câu Hỏi Thường Gặp
+                        </h3>
+                        <div style="margin: 1rem 0;">
+                            <strong data-i18n="guide_faq1_q">Q: Làm sao để reset mật khẩu?</strong><br>
+                            <span data-i18n="guide_faq1_a">A: Nhấp vào "Quên mật khẩu" ở trang đăng nhập và làm theo
+                                hướng dẫn.</span>
+                        </div>
+                        <div style="margin: 1rem 0;">
+                            <strong data-i18n="guide_faq2_q">Q: Ứng dụng bị lag, phải làm sao?</strong><br>
+                            <span data-i18n="guide_faq2_a">A: Thử xóa cache hoặc khởi động lại ứng dụng.</span>
+                        </div>
+                        <div style="margin: 1rem 0;">
+                            <strong data-i18n="guide_faq3_q">Q: Làm sao để liên hệ hỗ trợ?</strong><br>
+                            <span data-i18n="guide_faq3_a">A: Gửi email đến support@example.com hoặc gọi hotline
+                                1900-xxxx.</span>
+                        </div>
+                    </div>
+                    <div class="image-grid">
+                        <div class="image-item" data-media-id="guide_img11" data-i18n="guide_img11">Reset Mật Khẩu</div>
+                        <div class="image-item" data-media-id="guide_img12" data-i18n="guide_img12">Xóa Cache</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PRIVACY POLICY PAGE -->
+    <div id="privacy" class="page">
+        <div class="container">
+            <h1 style="text-align: center; font-size: 3rem; color: #333; margin-bottom: 2rem;"
+                data-i18n="privacy_title">Chính Sách Bảo Mật</h1>
+            <div class="last-updated" data-i18n="privacy_updated">Cập nhật lần cuối: 17/10/2025</div>
+            <div class="privacy-content">
+                <div class="privacy-section">
+                    <h2 data-i18n="privacy_intro_title">1. Giới Thiệu</h2>
+                    <p data-i18n="privacy_intro_p1">
+                        Chào mừng bạn đến với dịch vụ của chúng tôi. Chúng tôi cam kết bảo vệ quyền riêng tư và thông
+                        tin cá nhân của bạn. Chính sách bảo mật này giải thích cách chúng tôi thu thập, sử dụng, lưu trữ
+                        và bảo vệ thông tin của bạn khi sử dụng dịch vụ.
+                    </p>
+                    <p data-i18n="privacy_intro_p2">
+                        Bằng cách sử dụng dịch vụ của chúng tôi, bạn đồng ý với các điều khoản được mô tả trong chính
+                        sách này.
+                    </p>
+                </div>
+                <div class="privacy-section">
+                    <h2 data-i18n="privacy_collect_title">2. Thông Tin Chúng Tôi Thu Thập</h2>
+                    <h3 data-i18n="privacy_collect_personal">2.1. Thông Tin Cá Nhân</h3>
+                    <p data-i18n="privacy_collect_personal_desc">Chúng tôi có thể thu thập các thông tin sau:</p>
+                    <ul>
+                        <li data-i18n="privacy_collect_item1">Họ tên, địa chỉ email, số điện thoại</li>
+                        <li data-i18n="privacy_collect_item2">Thông tin tài khoản và mật khẩu</li>
+                        <li data-i18n="privacy_collect_item3">Thông tin thanh toán và giao dịch</li>
+                        <li data-i18n="privacy_collect_item4">Địa chỉ IP và thông tin thiết bị</li>
+                    </ul>
+                    <h3 data-i18n="privacy_collect_usage">2.2. Thông Tin Sử Dụng</h3>
+                    <p data-i18n="privacy_collect_usage_desc">Chúng tôi tự động thu thập thông tin về cách bạn sử dụng
+                        dịch vụ, bao gồm các trang bạn truy cập, thời gian sử dụng và các tính năng bạn tương tác.</p>
+                </div>
+                <div class="privacy-section">
+                    <h2 data-i18n="privacy_use_title">3. Cách Chúng Tôi Sử Dụng Thông Tin</h2>
+                    <p data-i18n="privacy_use_desc">Chúng tôi sử dụng thông tin của bạn để:</p>
+                    <ul>
+                        <li data-i18n="privacy_use_item1">Cung cấp và duy trì dịch vụ</li>
+                        <li data-i18n="privacy_use_item2">Cải thiện và tùy chỉnh trải nghiệm người dùng</li>
+                        <li data-i18n="privacy_use_item3">Xử lý giao dịch và thanh toán</li>
+                        <li data-i18n="privacy_use_item4">Gửi thông báo quan trọng và cập nhật dịch vụ</li>
+                        <li data-i18n="privacy_use_item5">Phân tích và cải thiện hiệu suất dịch vụ</li>
+                        <li data-i18n="privacy_use_item6">Bảo vệ chống gian lận và lạm dụng</li>
+                    </ul>
+                </div>
+                <div class="privacy-section">
+                    <h2 data-i18n="privacy_share_title">4. Chia Sẻ Thông Tin</h2>
+                    <p data-i18n="privacy_share_desc">Chúng tôi không bán thông tin cá nhân của bạn. Chúng tôi chỉ chia
+                        sẻ thông tin trong các trường hợp sau:</p>
+                    <ul>
+                        <li data-i18n="privacy_share_item1">Với đối tác dịch vụ đáng tin cậy để vận hành dịch vụ</li>
+                        <li data-i18n="privacy_share_item2">Khi được yêu cầu bởi luật pháp hoặc cơ quan có thẩm quyền
+                        </li>
+                        <li data-i18n="privacy_share_item3">Để bảo vệ quyền lợi và an toàn của chúng tôi và người dùng
+                        </li>
+                        <li data-i18n="privacy_share_item4">Trong trường hợp sáp nhập hoặc mua bán công ty</li>
+                    </ul>
+                </div>
+                <div class="privacy-section">
+                    <h2 data-i18n="privacy_security_title">5. Bảo Mật Dữ Liệu</h2>
+                    <p data-i18n="privacy_security_desc">
+                        Chúng tôi sử dụng các biện pháp bảo mật tiêu chuẩn ngành để bảo vệ thông tin của bạn, bao gồm mã
+                        hóa SSL/TLS, tường lửa và kiểm soát truy cập nghiêm ngặt.
+                    </p>
+                    <p data-i18n="privacy_security_warning">
+                        Tuy nhiên, không có phương thức truyền tải qua Internet nào là hoàn toàn an toàn 100%. Chúng tôi
+                        khuyến nghị bạn bảo vệ thông tin đăng nhập của mình.
+                    </p>
+                </div>
+                <div class="privacy-section">
+                    <h2 data-i18n="privacy_cookies_title">6. Cookies và Công Nghệ Theo Dõi</h2>
+                    <p data-i18n="privacy_cookies_desc">
+                        Chúng tôi sử dụng cookies và các công nghệ tương tự để cải thiện trải nghiệm của bạn, phân tích
+                        lưu lượng truy cập và cá nhân hóa nội dung.
+                    </p>
+                    <p data-i18n="privacy_cookies_control">
+                        Bạn có thể kiểm soát cookies thông qua cài đặt trình duyệt của mình, nhưng việc vô hiệu hóa có
+                        thể ảnh hưởng đến một số tính năng của dịch vụ.
+                    </p>
+                </div>
+                <div class="privacy-section">
+                    <h2 data-i18n="privacy_rights_title">7. Quyền Của Bạn</h2>
+                    <p data-i18n="privacy_rights_desc">Bạn có quyền:</p>
+                    <ul>
+                        <li data-i18n="privacy_rights_item1">Truy cập và xem thông tin cá nhân của bạn</li>
+                        <li data-i18n="privacy_rights_item2">Yêu cầu sửa đổi hoặc cập nhật thông tin</li>
+                        <li data-i18n="privacy_rights_item3">Xóa tài khoản và dữ liệu của bạn</li>
+                        <li data-i18n="privacy_rights_item4">Từ chối nhận email marketing</li>
+                        <li data-i18n="privacy_rights_item5">Xuất dữ liệu của bạn ở định dạng có thể đọc được</li>
+                    </ul>
+                    <p data-i18n="privacy_rights_contact">
+                        Để thực hiện các quyền này, vui lòng liên hệ với chúng tôi qua email: privacy@example.com
+                    </p>
+                </div>
+                <div class="privacy-section">
+                    <h2 data-i18n="privacy_children_title">8. Quyền Riêng Tư Của Trẻ Em</h2>
+                    <p data-i18n="privacy_children_desc">
+                        Dịch vụ của chúng tôi không dành cho trẻ em dưới 13 tuổi. Chúng tôi không cố ý thu thập thông
+                        tin từ trẻ em. Nếu bạn tin rằng chúng tôi đã thu thập thông tin từ trẻ em, vui lòng liên hệ để
+                        chúng tôi xóa dữ liệu đó.
+                    </p>
+                </div>
+                <div class="privacy-section">
+                    <h2 data-i18n="privacy_changes_title">9. Thay Đổi Chính Sách</h2>
+                    <p data-i18n="privacy_changes_desc">
+                        Chúng tôi có thể cập nhật chính sách bảo mật này theo thời gian. Chúng tôi sẽ thông báo cho bạn
+                        về bất kỳ thay đổi quan trọng nào qua email hoặc thông báo trên dịch vụ.
+                    </p>
+                    <p data-i18n="privacy_changes_review">
+                        Chúng tôi khuyến nghị bạn xem lại chính sách này định kỳ để cập nhật thông tin mới nhất.
+                    </p>
+                </div>
+                <div class="privacy-section">
+                    <h2 data-i18n="privacy_contact_title">10. Liên Hệ</h2>
+                    <p data-i18n="privacy_contact_desc">Nếu bạn có bất kỳ câu hỏi nào về chính sách bảo mật này, vui
+                        lòng liên hệ:</p>
+                    <ul>
+                        <li data-i18n="privacy_contact_email">Email: privacy@example.com</li>
+                        <li data-i18n="privacy_contact_phone">Điện thoại: +84 123 456 789</li>
+                        <li data-i18n="privacy_contact_address">Địa chỉ: 123 Đường ABC, Quận 1, TP.HCM</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p data-i18n="footer_copyright">&copy; 2025 My Product. All rights reserved.</p>
+        <p data-i18n="footer_contact">Email: contact@example.com | Phone: +84 123 456 789</p>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTopBtn" title="Lên đầu trang">↑</button>
+
+    <script src="translations.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
